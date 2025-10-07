@@ -1,5 +1,6 @@
 import {
   isRouteErrorResponse,
+  Link,
   Links,
   Meta,
   Outlet,
@@ -42,7 +43,48 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-  return <Outlet />;
+  return (
+    <div>
+      <nav // 1.添加导航信息
+        style={{
+          padding: "20px",
+          backgroundColor: "#f0f0f0",
+          marginBottom: "20px",
+        }}
+      >
+        <Link
+          to="/"
+          style={{
+            marginRight: "20px",
+            textDecoration: "none",
+            color: "#007bff",
+          }}
+        >
+          首页
+        </Link>
+        <Link
+          to="/about"
+          style={{
+            marginRight: "20px",
+            textDecoration: "none",
+            color: "#007bff",
+          }}
+        >
+          关于我们啊
+        </Link>
+        <Link
+          to="/more"
+          style={{
+            textDecoration: "none",
+            color: "#007bff",
+          }}
+        >
+          更多信息
+        </Link>
+      </nav>
+      <Outlet />
+    </div>
+  );
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
