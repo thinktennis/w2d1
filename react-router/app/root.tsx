@@ -75,11 +75,43 @@ export default function App() {
         <Link
           to="/more"
           style={{
+            marginRight: "20px",
             textDecoration: "none",
             color: "#007bff",
           }}
         >
           更多信息
+        </Link>
+
+        <Link
+          to="/useCallback"
+          style={{
+            marginRight: "20px",
+            textDecoration: "none",
+            color: "#007bff",
+          }}
+        >
+          useCallback
+        </Link>
+        <Link
+          to="/useContext"
+          style={{
+            marginRight: "20px",
+            textDecoration: "none",
+            color: "#007bff",
+          }}
+        >
+          useContext
+        </Link>
+        <Link
+          to="/useEffect"
+          style={{
+            marginRight: "20px",
+            textDecoration: "none",
+            color: "#007bff",
+          }}
+        >
+          useEffect
         </Link>
       </nav>
       <Outlet />
